@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky Leap Néon - Run 3D</title>
+  <link rel="stylesheet" href="run3d.css">
+</head>
+<body>
+  <main class="run-shell">
+    <header class="run-header">
+      <div>
+        <p class="eyebrow">Sky Leap Néon</p>
+        <h1>Run <span>3D</span></h1>
+      </div>
+      <div class="run-actions">
+        <button id="sound-button" class="secondary-button" type="button">Son : ON</button>
+        <button id="pause-button" class="secondary-button" type="button" disabled>Pause</button>
+        <a class="secondary-button" href="index.html">Menu principal</a>
+      </div>
+    </header>
+
+    <section class="run-hud" aria-live="polite">
+      <div class="hud-item"><span>Distance</span><strong id="distance-label">0 m</strong></div>
+      <div class="hud-item"><span>Score</span><strong id="score-label">0</strong></div>
+      <div class="hud-item"><span>Pièces</span><strong id="coin-label">0</strong></div>
+      <div class="hud-item"><span>Vie</span><strong id="health-label">♥♥♥</strong></div>
+      <div class="hud-item"><span>Record</span><strong id="best-label">0 m</strong></div>
+    </section>
+
+    <section class="run-canvas-wrap">
+      <canvas id="glcanvas" width="960" height="540" aria-label="Mode Run 3D WebGL"></canvas>
+      <div id="toast" class="toast" hidden></div>
+      <div id="overlay" class="overlay">
+        <p id="overlay-kicker" class="overlay-kicker">Mode Run 3D</p>
+        <h2 id="overlay-title">Run 3D</h2>
+        <p id="overlay-text">Esquivez les obstacles, collectez les pièces et battez votre record de distance.</p>
+        <div id="achievements-panel" class="achievements-panel">
+          <h3>Succès</h3>
+          <ul id="achievements-list"></ul>
+        </div>
+        <div class="overlay-actions">
+          <button id="start-button" type="button">Lancer le run</button>
+          <button id="menu-button" class="secondary-button" type="button" hidden>Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="touch-controls" aria-label="Commandes tactiles">
+      <div class="touch-direction">
+        <button id="touch-left" type="button" aria-label="Aller à gauche">◀</button>
+        <button id="touch-right" type="button" aria-label="Aller à droite">▶</button>
+      </div>
+      <button id="touch-jump" class="touch-jump" type="button">Saut</button>
+    </section>
+
+    <footer class="controls">
+      <p><kbd>A</kbd><kbd>D</kbd> ou <kbd>←</kbd><kbd>→</kbd> pour changer de voie</p>
+      <p><kbd>Espace</kbd> ou <kbd>W</kbd> pour sauter et double sauter</p>
+      <p><kbd>P</kbd> pause · <kbd>R</kbd> recommencer · <kbd>M</kbd> son</p>
+    </footer>
+  </main>
+  <script src="run3d-renderer.js"></script>
+  <script src="run3d.js"></script>
+</body>
+</html>

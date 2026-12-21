@@ -37,3 +37,17 @@ Sur mobile, utilisez les boutons tactiles affichés sous le jeu.
 3. **Braise** : niveau plus dense avec de nombreux hazards
 
 Atteignez le portail à la fin de chaque niveau. Les pièces et les vies restantes rapportent des bonus. Terminez un niveau pour débloquer le suivant.
+
+## Mode Run 3D WebGL
+
+Le menu principal contient un lien vers `run3d.html`, un mode run infini rendu en WebGL sans dépendance externe.
+
+- Landscape 3D animé avec collines latérales
+- Modèles low-poly du joueur, des obstacles et des pièces
+- Reflets des objets sur le sol
+- Post-traitement inspiré de ReShade : bloom, color grading, aberration chromatique, vignette, scanlines et grain
+- Menu 3D animé, distance, score, vies et records
+- 8 succès sauvegardés localement
+- Commandes clavier et tactiles
+
+ReShade étant un mod PC, il ne peut pas être utilisé dans un navigateur. Les effets visuels du mode 3D sont des équivalents WebGL.
