@@ -103,6 +103,11 @@ h1 span {
   background: #1e293b;
 }
 
+.mode-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
 .hud {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
