@@ -3,35 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sky Leap - Mini-jeu de plateforme</title>
+  <title>Sky Leap Néon</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="game-shell">
     <header class="game-header">
       <div>
-        <p class="eyebrow">Mini-jeu HTML5</p>
-        <h1>Sky Leap</h1>
+        <p class="eyebrow">Aventure HTML5</p>
+        <h1>Sky Leap <span>Néon</span></h1>
       </div>
-      <div class="stats" aria-live="polite">
-        <span>Pièces <strong id="score">0</strong></span>
-        <span>Temps <strong id="timer">60</strong></span>
+      <div class="header-actions">
+        <button id="sound-button" class="secondary-button" type="button">Son : ON</button>
+        <button id="pause-button" class="secondary-button" type="button" disabled>Pause</button>
       </div>
     </header>
 
+    <section class="hud" aria-live="polite">
+      <div class="hud-item"><span>Niveau</span><strong id="level-label">1 / 3</strong></div>
+      <div class="hud-item"><span>Vie</span><strong id="health-label">♥♥♥</strong></div>
+      <div class="hud-item"><span>Pièces</span><strong id="coin-label">0 / 0</strong></div>
+      <div class="hud-item"><span>Score</span><strong id="score-label">0</strong></div>
+      <div class="hud-item"><span>Temps</span><strong id="timer-label">0</strong></div>
+    </section>
+
     <section class="canvas-wrap">
-      <canvas id="game" width="960" height="540" aria-label="Jeu de plateforme Sky Leap"></canvas>
+      <canvas id="game" width="960" height="540" aria-label="Jeu de plateforme Sky Leap Néon"></canvas>
       <div id="overlay" class="overlay">
-        <h2 id="overlay-title">Sky Leap</h2>
-        <p id="overlay-text">Collectez toutes les pièces, puis atteignez le drapeau avant la fin du chrono.</p>
-        <button id="start-button" type="button">Commencer</button>
+        <p id="overlay-kicker" class="overlay-kicker">Aventure néon</p>
+        <h2 id="overlay-title">Sky Leap Néon</h2>
+        <p id="overlay-text">Trois niveaux, des ennemis, des power-ups et un record à battre.</p>
+        <div id="level-select" class="level-select">
+          <button id="level-button-0" class="level-button" type="button">Niveau 1</button>
+          <button id="level-button-1" class="level-button" type="button">Niveau 2</button>
+          <button id="level-button-2" class="level-button" type="button">Niveau 3</button>
+        </div>
+        <div class="overlay-actions">
+          <button id="start-button" type="button">Nouvelle aventure</button>
+          <button id="menu-button" class="secondary-button" type="button" hidden>Menu</button>
+        </div>
       </div>
+    </section>
+
+    <section class="touch-controls" aria-label="Commandes tactiles">
+      <div class="touch-direction">
+        <button id="touch-left" type="button" aria-label="Aller à gauche">◀</button>
+        <button id="touch-right" type="button" aria-label="Aller à droite">▶</button>
+      </div>
+      <button id="touch-jump" class="touch-jump" type="button">Saut</button>
     </section>
 
     <footer class="controls">
       <p><kbd>A</kbd><kbd>D</kbd> ou <kbd>←</kbd><kbd>→</kbd> pour bouger</p>
-      <p><kbd>Espace</kbd>, <kbd>W</kbd> ou <kbd>↑</kbd> pour sauter</p>
-      <p><kbd>R</kbd> pour recommencer</p>
+      <p><kbd>Espace</kbd> ou <kbd>W</kbd> pour sauter et double sauter</p>
+      <p><kbd>P</kbd> pause · <kbd>R</kbd> recommencer · <kbd>M</kbd> son</p>
     </footer>
   </main>
   <script src="game.js"></script>
