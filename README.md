@@ -37,3 +37,17 @@ Sur mobile, utilisez les boutons tactiles affichés sous le jeu.
 3. **Braise** : niveau plus dense avec de nombreux hazards
 
 Atteignez le portail à la fin de chaque niveau. Les pièces et les vies restantes rapportent des bonus. Terminez un niveau pour débloquer le suivant.
+
+## Mode RPG — L’Héritage d’Aetheria
+
+Le menu principal contient un lien vers `rpg.html`, un RPG complet avec sauvegarde locale.
+
+- Scénario en 3 actes et finale avec VOrth, le Roi des Cendres
+- Village Nexus avec 7 PNJ à sauver pendant l’aventure
+- Attributs, XP, niveaux, points de compétences et calcul de stats
+- Monnaie Éclats et ressources : Minerai, Herbes, Composants
+- Combats à tours avec ennemis communs, boss et phases finales
+- Compétences actives et passives, magie et sortilèges
+- Forge, enchantements, métiers et sous-métiers
+- Cuisine avec buffs, inventaire et équipement
+- Sauvegarde et continuation de partie dans le navigateur
