@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky Leap - Mini-jeu de plateforme</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <div>
+        <p class="eyebrow">Mini-jeu HTML5</p>
+        <h1>Sky Leap</h1>
+      </div>
+      <div class="stats" aria-live="polite">
+        <span>Pièces <strong id="score">0</strong></span>
+        <span>Temps <strong id="timer">60</strong></span>
+      </div>
+    </header>
+
+    <section class="canvas-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Jeu de plateforme Sky Leap"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">Sky Leap</h2>
+        <p id="overlay-text">Collectez toutes les pièces, puis atteignez le drapeau avant la fin du chrono.</p>
+        <button id="start-button" type="button">Commencer</button>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <p><kbd>A</kbd><kbd>D</kbd> ou <kbd>←</kbd><kbd>→</kbd> pour bouger</p>
+      <p><kbd>Espace</kbd>, <kbd>W</kbd> ou <kbd>↑</kbd> pour sauter</p>
+      <p><kbd>R</kbd> pour recommencer</p>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
